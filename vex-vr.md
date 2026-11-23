@@ -1,4 +1,4 @@
-This page documents my work and learning throughout the VEX VR Computer Science course.
+ This page documents my work and learning throughout the VEX VR Computer Science course.
 
 ----------------------------------------------------------------------
 
@@ -17,3 +17,4 @@ Search the instructions on how to build it.
 
 ### What I Learned
 
+I learned how to build with screws, connect cables, and set up a controller for my robot.
