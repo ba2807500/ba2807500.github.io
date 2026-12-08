@@ -6,21 +6,20 @@
 
 ### Goal
 
-Build a completely working robot and learn how to connect cables, and make everything work together. 
+Learn how to control a robot.  
 
 ### My Solution
-
-Search the instructions on how to build it. 
-<img width="1031" height="535" alt="image" src="https://github.com/user-attachments/assets/98eac3ef-4bf1-4791-b34d-d6e53b0065f6" />
+Search instructions on how to control it, practice with my teacher assignments, and ask for help.
 
 
-### Challenge 1: I started with building the base by putting together metal parts, screws and attaching the wheels.
+### Challenge 1: I did not know what to do so I asked for help and learned basic things. 
 
-### CHallenge 2: Then, I started connecting the cables and setting them up in settings.
+### Challenge 2: I asked my teacher and some people in my class for help and I learned how to use sensors.
 
-### CHallenge 3: I struggled, but with helped I managed to connect a controller to the robot and made it functional. 
+### Challenge 3: : There were some things I struggled with, and asked for help and learned how to use more advanced commands such as repeat, paint, sensors, speed, etc. 
+
+### What I Learned:
+
+I learned how to control a robot and how to use advanced commands to accomplish goals in some maps in Vex vr. 
 
 
-### What I Learned
-
-I learned how to build with screws, connect cables, and set up a controller for my robot.
